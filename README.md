@@ -10,6 +10,7 @@ Shared static assets (icons) that my other projects load directly from this repo
 [Periodic-Table-Angular-Demo](https://github.com/Azalurg/Periodic-Table-Angular-Demo).
 
 - `icons/web`: website icon (SVG, PNG, ICO)
+- `images/icon.ico`: website icon at its original path, still used by four of the projects above
 - `icons/job`: job icon (SVG, PNG)
 
 Looking for my CV? It's at [azalurg.github.io/Patryk_Wawrzyniak_CV.pdf](https://azalurg.github.io/Patryk_Wawrzyniak_CV.pdf).
