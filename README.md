@@ -1,8 +1,10 @@
 # Public
 
-Shared static assets (icons) that my other projects load directly from this repository.
+My public documents (CV, thesis summary) and icons shared by my other projects.
 
-**Don't move or rename the files:** they are used by raw URL in
+## Icons
+
+**Don't move or rename these files:** they are used by raw URL in
 [azalurg.github.io](https://github.com/Azalurg/azalurg.github.io),
 [homepage](https://github.com/Azalurg/homepage),
 [LibraAlchemy](https://github.com/Azalurg/LibraAlchemy),
@@ -13,4 +15,7 @@ Shared static assets (icons) that my other projects load directly from this repo
 - `images/icon.ico`: website icon at its original path, still used by four of the projects above
 - `icons/job`: job icon (SVG, PNG)
 
-Looking for my CV? It's at [azalurg.github.io/Patryk_Wawrzyniak_CV.pdf](https://azalurg.github.io/Patryk_Wawrzyniak_CV.pdf).
+## Documents
+
+- [CV](https://azalurg.github.io/public/documents/Patryk_Wawrzyniak_CV.pdf)
+- Master's thesis summary: [English](https://azalurg.github.io/public/documents/Patryk_Wawrzyniak_Thesis_Summary_EN.pdf), [Polish](https://azalurg.github.io/public/documents/Patryk_Wawrzyniak_Thesis_Summary_PL.pdf)
